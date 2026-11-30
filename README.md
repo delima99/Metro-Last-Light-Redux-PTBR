@@ -44,7 +44,6 @@ A captura abaixo registra o menu principal do jogo em execução, com os princip
 
 *Captura em 600 × 337 pixels. O painel promocional superior direito permanece em inglês porque contém uma campanha gráfica dinâmica de METRO 2039, com imagem, texto e QR Code. Esse material publicitário não é uma sequência comum de textos do arquivo de idioma do jogo; por isso, não é traduzido pelo processo normal de localização. O comando de interface “Visitar URL” está em português.*
 
-Referências sobre o conteúdo promocional: [anúncio oficial de pré-venda de METRO 2039](https://store.steampowered.com/news/app/286690/view/683015461706663608) e [publicação da Deep Silver](https://www.deepsilver.com/games/metro2039/news/metro-2039-pre-order-now).
 
 ### Validação e qualidade
 
