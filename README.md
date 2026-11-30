@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🇧🇷 Metro: Last Light Redux — Tradução PT-BR
+# 🇧🇷 Metro: Last Light Redux — Tradução PT-BR 
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro**
 
