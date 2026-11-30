@@ -36,6 +36,16 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
 
+### Primeira captura do menu principal traduzido
+
+A captura abaixo registra o menu principal do jogo em execução, com os principais comandos visíveis em português brasileiro.
+
+![Menu principal de Metro: Last Light Redux traduzido para PT-BR](assets/menu-principal-ptbr-600x337.webp)
+
+*Captura em 600 × 337 pixels. O painel promocional superior direito permanece em inglês porque contém uma campanha gráfica dinâmica de METRO 2039, com imagem, texto e QR Code. Esse material publicitário não é uma sequência comum de textos do arquivo de idioma do jogo; por isso, não é traduzido pelo processo normal de localização. O comando de interface “Visitar URL” está em português.*
+
+Referências sobre o conteúdo promocional: [anúncio oficial de pré-venda de METRO 2039](https://store.steampowered.com/news/app/286690/view/683015461706663608) e [publicação da Deep Silver](https://www.deepsilver.com/games/metro2039/news/metro-2039-pre-order-now).
+
 ### Validação e qualidade
 
 - Foi realizada auditoria estrutural dos checkpoints anteriores, abrangendo 558 arquivos de lote e 16.740 registros, com posições contínuas e alinhamento estrutural verificado em relação à fonte utilizada naquela auditoria.
