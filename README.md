@@ -40,7 +40,7 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 A captura abaixo registra o menu principal do jogo em execução, com os principais comandos visíveis em português brasileiro.
 
-![Menu principal de Metro: Last Light Redux traduzido para PT-BR](assets/menu-principal-ptbr-600x337.webp)
+![Menu principal de Metro: Last Light Redux traduzido para PT-BR](assets/menu-principal-metro-last-light-redux.jpg)
 
 *Captura em 600 × 337 pixels. O painel promocional superior direito permanece em inglês porque contém uma campanha gráfica dinâmica de METRO 2039, com imagem, texto e QR Code. Esse material publicitário não é uma sequência comum de textos do arquivo de idioma do jogo; por isso, não é traduzido pelo processo normal de localização. O comando de interface “Visitar URL” está em português.*
 
